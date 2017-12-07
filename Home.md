@@ -1,0 +1,2 @@
+Welcome to the ThaiSyllableCutterByBP wiki!<br>
+a toy projet to learn BP mechanism, reference material http://www.wildml.com/2015/09/implementing-a-neural-network-from-scratch/<br>
