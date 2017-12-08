@@ -9,5 +9,9 @@ hidden_size = 100, num_passes =50;<br>
 accuracy is 99.98% <br>
 hidden_size = 100, num_passes =30;<br>
 accuracy is 99.98% <br>
+hidden_size = 100, num_passes =20;<br>
+accuracy is 99.98% <br>
+hidden_size = 100, num_passes =15;<br>
+accuracy is 1.68% <br>
 hidden_size = 100, num_passes =10;<br>
 accuracy is 0% <br>
