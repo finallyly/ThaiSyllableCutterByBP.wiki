@@ -5,4 +5,5 @@ hidden_size =300, num_passes=500;<br>
 
 hidden_size = 300, num_passes =50;<br>
 accuracy is 99.74% <br>
-
+hidden_size = 100, num_passes =50;<br>
+accuracy is 99.98% <br>
