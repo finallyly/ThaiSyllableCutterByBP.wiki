@@ -8,6 +8,9 @@ accuracy is 99.74% <br>
 
 hidden_size =50, num_passes=20;<br>
 accuracy is 100% <br>
+
+hidden_size =30, num_passes=20;<br>
+accuracy is 1.18% <br>
 hidden_size = 300, num_passes =50;<br>
 accuracy is 99.74% <br>
 hidden_size = 100, num_passes =50;<br>
